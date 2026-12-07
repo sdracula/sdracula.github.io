@@ -6,9 +6,9 @@
   "source": "github-graphql",
   "calendarDates": "upstream-date-labels",
   "todayTimezone": "Asia/Shanghai",
-  "lastSuccessfulSync": "2026-12-06T20:41:48.231Z",
+  "lastSuccessfulSync": "2026-12-07T08:31:06.020Z",
   "coverageStart": "2025-12-08",
-  "coverageEnd": "2026-12-06",
+  "coverageEnd": "2026-12-07",
   "days": {
     "2026-10-11": 2,
     "2026-10-13": 1
