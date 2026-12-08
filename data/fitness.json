@@ -2,7 +2,7 @@
   "version": 1,
   "metric": "training-minutes",
   "source": "data/fitness.md",
-  "lastSuccessfulSync": "2026-12-07T08:31:01.572Z",
+  "lastSuccessfulSync": "2026-12-08T02:16:07.556Z",
   "days": {
     "2026-10-09": 60,
     "2026-10-10": 60,
